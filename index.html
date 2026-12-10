@@ -3,14 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinéma du Village - Accueil</title>
     <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-    <script src="
-    https://cdn.jsdelivr.net/npm/lodash@4.18.1/lodash.min.js
-    "></script>
-    <script src ="https://code.jquery.com/jquery-4.1.0.js"></script>
+    <script src="index.js" defer></script>
 </head>
-<body>
+<body class="bg-wine">
+
+    <header class="main-header">
+        <h1>Cinéma du Village</h1>
+        <p>Votre sélection de films à l'affiche</p>
+    </header>
+
+    <main class="container">
+        <!-- Films tendances et bouton charger plus -->
+        <section class="movie-section">
+            <div class="section-header">
+                <h2>🔥 Films tendances</h2>
+                <button id="load-more-btn" class="btn-primary">Charger plus de tendances</button>
+            </div>
+            <div id="trending-movies" class="horizontal-scroll"></div>
+        </section>
+
+        <!-- Anciens films (Classiques) -->
+        <section class="movie-section">
+            <h2>🎞️ Les grands classiques (Anciens films)</h2>
+            <button id="load-more-classic-btn" class="btn-primary">Charger plus de classiques</button>
+            <div id="classic-movies" class="horizontal-scroll"></div>
+        </section>
+
+        <!-- Films pour enfants -->
+        <section class="movie-section">
+            <h2>🧸 Pour les enfants</h2>
+            <button id="load-more-kids-btn" class="btn-primary">Charger plus de films pour enfants</button>
+            <div id="kids-movies" class="horizontal-scroll"></div>
+        </section>
+    </main>
+
+    <!-- Barre de navigation en bas -->
+    <nav class="bottom-nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav-item active">Accueil</a>
+        <a href="search.html" class="nav-item">Rechercher</a>
+        <a href="movie.html" class="nav-item">Films</a>
+    </nav>
 
 </body>
 </html>

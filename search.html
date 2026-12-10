@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinéma du Village - Recherche</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="search.js" defer></script>
+</head>
+<body class="bg-wine">
+
+    <header class="main-header">
+        <h1>Rechercher un film</h1>
+        <form id="search-form" class="search-bar">
+            <label for="search-input" class="sr-only">Titre du film</label>
+            <input type="search" id="search-input" placeholder="Ex: Guardians of the Galaxy, Inception..." autocomplete="off">
+        </form>
+    </header>
+
+    <main class="container">
+        <p id="search-status" class="status-text">Tapez le titre d'un film pour lancer la recherche en temps réel.</p>
+        <div id="search-results" class="horizontal-scroll"></div>
+        <div class="center-actions">
+            <button id="load-more-search" class="btn-primary" style="display: none;">Charger plus de résultats</button>
+        </div>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav-item">Accueil</a>
+        <a href="search.html" class="nav-item active">Rechercher</a>
+        <a href="movie.html" class="nav-item">Films</a>
+    </nav>
+
+</body>
+</html>

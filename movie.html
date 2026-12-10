@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cinéma du Village - Fiche de Films</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="movie.js" defer></script>
+</head>
+<body class="bg-wine">
+
+    <header class="main-header">
+        <h1>Espace Films</h1>
+    </header>
+
+    <main class="container">
+        <!-- Fiche du film sélectionné -->
+        <section id="movie-details-container" class="movie-details-box" style="display: none;"></section>
+
+        <!-- Propositions de films basées sur l'historique -->
+        <section class="movie-section">
+            <h2>✨ Recommandés pour vous</h2>
+            <div id="recommended-movies" class="horizontal-scroll"></div>
+        </section>
+
+        <!-- Films déjà regardés -->
+        <section class="movie-section">
+            <h2>👁️ Films déjà regardés</h2>
+            <div id="watched-movies" class="horizontal-scroll"></div>
+        </section>
+    </main>
+
+    <nav class="bottom-nav" aria-label="Navigation principale">
+        <a href="index.html" class="nav-item">Accueil</a>
+        <a href="search.html" class="nav-item">Rechercher</a>
+        <a href="movie.html" class="nav-item active">Films</a>
+    </nav>
+
+</body>
+</html>
